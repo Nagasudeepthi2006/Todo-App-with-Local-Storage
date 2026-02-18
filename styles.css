@@ -1,0 +1,93 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc); /* Updated gradient */
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    background: #fefefe; /* Slightly softer white */
+    width: 600px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.input-section, .controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input, select {
+    padding: 8px;
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 8px 15px;
+    border: none;
+    background: #2575fc; /* Updated button color */
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #1a5edb; /* Hover shade */
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f0f4ff; /* Task background updated */
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.task-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Priority indicators updated */
+.priority-High { border-left: 6px solid #e63946; } /* Red */
+.priority-Medium { border-left: 6px solid #f4a261; } /* Orange */
+.priority-Low { border-left: 6px solid #2a9d8f; } /* Teal */
+
+.actions {
+    margin-top: 8px;
+    display: flex;
+    gap: 10px;
+}
+
+.actions button {
+    background: #6c757d; /* Action buttons updated */
+    transition: background 0.3s;
+}
+
+.actions button:hover {
+    background: #495057; /* Hover shade */
+}
